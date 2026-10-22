@@ -35,3 +35,7 @@ Every main navigation item and content card links to a dedicated page. Includes 
 Added 53 unique travel photos from publicly accessible pages on India Inolvidable. The importer inspected 28 linked pages; five source page URLs failed. Duplicate files and decorative patterns are excluded from the visitor gallery. See `reference-images.json` for download provenance and `gallery-data.json` for reviewed captions and categories. Original image files and optimized WebP card images are stored in `dist/assets/reference/`. Source credits remain visible on gallery pages.
 
 The gallery has six category filters, batches of 12 photos, individual photo pages, previous/next navigation and a header gallery icon. All edits are available on the local preview requested by the user.
+
+## Vercel deployment
+
+Import the repository with its root directory unchanged. `vercel.json` builds the dedicated pages and publishes `dist` as the site root. This makes `/`, assets and nested page URLs resolve correctly.
