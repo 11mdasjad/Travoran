@@ -21,4 +21,4 @@ for file in root.rglob('*.html'):
   if target.is_dir():target=target/'index.html'
   if not target.exists():errors.append(f'{file.relative_to(root)}: missing {url}')
 assert not errors,'\n'.join(errors)
-print('PASS: all 36 pages have one H1, image alt text, and valid local links/assets.')
+print(f'PASS: all {len(list(root.rglob("*.html")))} pages have one H1, image alt text, and valid local links/assets.')
