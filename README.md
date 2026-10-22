@@ -1,15 +1,27 @@
 # TRAVORAN
 
-Responsive travel homepage based on the supplied visual reference. Buildless HTML, CSS and JavaScript, with destination details, illustrative tour itineraries, experience browsing, local favorites and a two-step downloadable trip request.
+Travel website matching the supplied green-and-gold visual direction. Buildless HTML, CSS and JavaScript.
 
-Run locally: `python3 -m http.server 4173 --directory dist`
+## Included
 
-The supplied screenshot's exact photographs were not supplied as separate assets. This implementation uses externally hosted Unsplash photography. Typography uses Google Fonts with local fallbacks.
+- Responsive homepage and 35 additional pages: destination listings and details, tour listings and day-by-day itineraries, travel stories, services, about, FAQs, privacy, gallery, saved journeys and trip planning.
+- Two-step downloadable trip requests, local saved favorites, filtered destination gallery and tour finder.
+- Locally served travel photography, canonical metadata on detail pages, Open Graph metadata, breadcrumbs, sitemap and robots.txt.
 
-## Integration status
+## Development
 
-No online booking, payment, enquiry delivery, authentication or admin backend is configured. The planner explicitly downloads requests without sending personal information. Tour itineraries are suggestions and do not promise confirmed availability. Marketing quotes replace unsupported customer testimonials.
+Run `python3 -m http.server 4173 --directory dist`.
 
-## Validation
+After updating homepage navigation or content arrays in `dist/app.js`, run `node scripts/build-pages.mjs` to regenerate dedicated pages.
 
-JavaScript syntax checked with `node --check dist/app.js`. Browser visual and interaction QA unavailable in the current environment.
+Check with `node --check dist/app.js` and `python3 scripts/check-site.py`.
+
+## Verification
+
+All 36 pages passed local link, image reference, H1 and image alternative text checks. Desktop Safari inspection covered destination rendering and the two-step planner, including preservation of destination and budget on back navigation. Mobile CSS is implemented but not visually verified on a mobile viewport.
+
+## Remaining integrations
+
+Online enquiry delivery, a database, authentication and a secure admin CMS are not implemented. Trip requests download in the browser and are not sent. Company contact information is needed before adding email or WhatsApp enquiry links. Business credentials, team profiles and genuine customer reviews must be supplied before publication of those claims. Itineraries are illustrative and do not guarantee availability or package inclusions.
+
+Images are sourced from Unsplash; the corrected Varanasi image is https://unsplash.com/s/photos/varanasi-ghat (photo-1561359313-0639aad49ca6). Other asset IDs are retained in their filenames. Fonts load from Google Fonts with system fallbacks.
