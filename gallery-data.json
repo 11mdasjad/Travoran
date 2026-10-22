@@ -1,0 +1,1016 @@
+{
+  "source": "https://www.indiainolvidable.com/",
+  "categories": {
+    "all": "All Photos",
+    "heritage": "Heritage & Cities",
+    "spiritual": "Spiritual Journeys",
+    "nature": "Nature & Adventure",
+    "moments": "Travel Moments",
+    "beyond": "Beyond India"
+  },
+  "photos": [
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/im-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "5ad00bf54f40",
+      "src": "/assets/reference/5ad00bf54f40.jpg",
+      "thumb": "/assets/reference/5ad00bf54f40-thumb.webp",
+      "width": 612,
+      "height": 487,
+      "digest": "542e9f262e5c5333314d1425670b1fc37813723b9b1efb9fa93c3d3196644f73",
+      "title": "The Taj Mahal & Its Reflection",
+      "category": "heritage",
+      "caption": "The Taj Mahal and its garden waterway."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-903877840-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-amritsar/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "abfdb702de09",
+      "src": "/assets/reference/abfdb702de09.jpg",
+      "thumb": "/assets/reference/abfdb702de09-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "5fa240c609e9fac33a78f4ae15b67950b245cda81423d7756ad97042d2205651",
+      "title": "Hawa Mahal at Golden Hour",
+      "category": "heritage",
+      "caption": "Jaipur’s iconic facade in warm evening light."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-905049262-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/trainglo-de-oro-con-varanasi/"
+      ],
+      "id": "796ec96d41ea",
+      "src": "/assets/reference/796ec96d41ea.jpg",
+      "thumb": "/assets/reference/796ec96d41ea-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "8d33f06591be066c96fd06dda45fc4d5460175c4abfc7d298766d682df425a48",
+      "title": "Boats Beside the Varanasi Ghats",
+      "category": "spiritual",
+      "caption": "Boats along the riverfront in soft morning light."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/istockphoto-1224021113-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/real-rajasthan/"
+      ],
+      "id": "26e6c1cda4bc",
+      "src": "/assets/reference/26e6c1cda4bc.jpg",
+      "thumb": "/assets/reference/26e6c1cda4bc-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "0847ebc223487dd856be830857a3f6b4d03baa63ae616797f64e49caf9a02673",
+      "title": "Caravans Across the Dunes",
+      "category": "nature",
+      "caption": "Camels crossing a dune beneath a colorful evening sky."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/ima-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/trainglo-de-oro/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "17e562ef423d",
+      "src": "/assets/reference/17e562ef423d.jpg",
+      "thumb": "/assets/reference/17e562ef423d-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "e348b606f8138dd1ddf33172acf0313767239563ac823e3dd32e778e8ee381d9",
+      "title": "Golden Temple Reflections",
+      "category": "spiritual",
+      "caption": "The Golden Temple reflected in the surrounding water."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/okk.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "c9723286dc15",
+      "src": "/assets/reference/c9723286dc15.jpg",
+      "thumb": "/assets/reference/c9723286dc15-thumb.webp",
+      "width": 612,
+      "height": 359,
+      "digest": "6036fb12395b1b110096686996aeb20b2d8edca734b60b13e2a194dfacbc8edf",
+      "title": "Delhi’s Red Fort",
+      "category": "heritage",
+      "caption": "Red sandstone walls and flags above the historic fort."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-1340295915-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/tour/descubrir-esencia-de-la-india/",
+        "https://www.indiainolvidable.com/tour/los-grandes-templos-con-las-playas/",
+        "https://www.indiainolvidable.com/tour/majestuso-rajasthan-con-safari-de-camello/",
+        "https://www.indiainolvidable.com/tour/real-rajasthan/",
+        "https://www.indiainolvidable.com/tour/safari-de-los-tigres/",
+        "https://www.indiainolvidable.com/tour/trainglo-de-oro-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-amritsar/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-nepal/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-yoga-y-meditacion-haridwar-rishikesh/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro/",
+        "https://www.indiainolvidable.com/tour/viaje-al-norte-y-centro-de-la-india-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico-de-la-india/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico/",
+        "https://www.indiainolvidable.com/tour/viaje-por-india-increible/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "4fe415704e05",
+      "src": "/assets/reference/4fe415704e05.jpg",
+      "thumb": "/assets/reference/4fe415704e05-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "ef006787aba83b37051128904fa1278e42d8100a0fe2b4498e250592b256f79f",
+      "title": "A Glimpse of the Wild",
+      "category": "nature",
+      "caption": "A tiger near a safari vehicle in a forest landscape."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/water-3154953_1280.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/"
+      ],
+      "id": "7dc67740a6de",
+      "src": "/assets/reference/7dc67740a6de.jpg",
+      "thumb": "/assets/reference/7dc67740a6de-thumb.webp",
+      "width": 1280,
+      "height": 623,
+      "digest": "9882f1e281a0c88df0f888be8d0fa76a2347a7256ef0275b1391838f64ea37e1",
+      "title": "Jal Mahal on the Lake",
+      "category": "heritage",
+      "caption": "Jaipur’s lake palace with flowers in the foreground."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/315299958_5800380820013852_5412021223567735423_n.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/galeria-de-clientes/",
+        "https://www.indiainolvidable.com/trainglo-de-oro/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "db88f6e0f94b",
+      "src": "/assets/reference/db88f6e0f94b.jpg",
+      "thumb": "/assets/reference/db88f6e0f94b-thumb.webp",
+      "width": 782,
+      "height": 768,
+      "digest": "52abd8592d085d246a5cf378802a3f85dbd296f2cdbe97fd97517f4120f049d0",
+      "title": "A Journey to the Taj Mahal",
+      "category": "moments",
+      "caption": "Travelers gathered in front of the Taj Mahal."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/370801075_679539954200494_7965586731152703248_n.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/galeria-de-clientes/",
+        "https://www.indiainolvidable.com/trainglo-de-oro/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "9e6beebe96ae",
+      "src": "/assets/reference/9e6beebe96ae.jpg",
+      "thumb": "/assets/reference/9e6beebe96ae-thumb.webp",
+      "width": 1599,
+      "height": 1200,
+      "digest": "3d62b32f2e907e13bd34e859a35b19cba3b39ebac7cb89aff9f4e0b3f5a4abf0",
+      "title": "Exploring Agra Fort",
+      "category": "moments",
+      "caption": "A visit beside the red sandstone walls of Agra Fort."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/379119856_692837806204042_909781300002736968_n.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/galeria-de-clientes/",
+        "https://www.indiainolvidable.com/trainglo-de-oro/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "bb88e4c7ce3e",
+      "src": "/assets/reference/bb88e4c7ce3e.jpg",
+      "thumb": "/assets/reference/bb88e4c7ce3e-thumb.webp",
+      "width": 960,
+      "height": 720,
+      "digest": "976e663ae024b9834ad9e7db1997c67e67074b562fb0f229d688bb3a3aae0f9b",
+      "title": "Colors of a Shared Journey",
+      "category": "moments",
+      "caption": "Travelers enjoying a colorful outdoor excursion."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/379261584_692837566204066_4311939912169413023_n.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/galeria-de-clientes/",
+        "https://www.indiainolvidable.com/trainglo-de-oro/"
+      ],
+      "id": "26b675742d36",
+      "src": "/assets/reference/26b675742d36.jpg",
+      "thumb": "/assets/reference/26b675742d36-thumb.webp",
+      "width": 960,
+      "height": 720,
+      "digest": "3f3c3a5061c417a38ad1ecfa1fd272098d608288377e0257aa7ce2ad904d6cc4",
+      "title": "On the Road to Amber",
+      "category": "moments",
+      "caption": "A hillside route near the fort, photographed during a journey."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/379543202_692837659537390_6054557219160210785_n.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/galeria-de-clientes/",
+        "https://www.indiainolvidable.com/trainglo-de-oro/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "e3afbdcf6d3c",
+      "src": "/assets/reference/e3afbdcf6d3c.jpg",
+      "thumb": "/assets/reference/e3afbdcf6d3c-thumb.webp",
+      "width": 960,
+      "height": 720,
+      "digest": "abdb2c5369be1d86659d699a03ada2fd2441037abd0fd445f6be47b72e04dcb5",
+      "title": "Fort Views Along the Way",
+      "category": "moments",
+      "caption": "Travelers looking out across a hillside fort approach."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/387874744_709174961236993_4115874043964901090_n.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/galeria-de-clientes/",
+        "https://www.indiainolvidable.com/trainglo-de-oro/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "88fccce07bcf",
+      "src": "/assets/reference/88fccce07bcf.jpg",
+      "thumb": "/assets/reference/88fccce07bcf-thumb.webp",
+      "width": 315,
+      "height": 315,
+      "digest": "d87dbb2f56895515268ca4883380808da6bcdcc74c886eb4fbc03a83d8db940b",
+      "title": "Moments Between Destinations",
+      "category": "moments",
+      "caption": "A group photograph during a city stop."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/387875883_709175004570322_2732256401919121384_n.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/galeria-de-clientes/",
+        "https://www.indiainolvidable.com/trainglo-de-oro/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "e268bebb4fda",
+      "src": "/assets/reference/e268bebb4fda.jpg",
+      "thumb": "/assets/reference/e268bebb4fda-thumb.webp",
+      "width": 315,
+      "height": 315,
+      "digest": "da03d9f99bf51e0e793761b9acf1113e37f3d60c042e5e17c856fb712bc12083",
+      "title": "Travelling Together",
+      "category": "moments",
+      "caption": "A group portrait from the reference travel collection."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/Rectangle-219a.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/acerca-de-nosotros/"
+      ],
+      "id": "5d1b1a7c108b",
+      "src": "/assets/reference/5d1b1a7c108b.jpg",
+      "thumb": "/assets/reference/5d1b1a7c108b-thumb.webp",
+      "width": 467,
+      "height": 623,
+      "digest": "ac34dc3e15819628c87f6deae50eb93c291a326bdc764092857dcb93fe4c3da7",
+      "title": "Coastal Cliffs & Blue Water",
+      "category": "beyond",
+      "caption": "A rocky coastline and a quiet turquoise bay."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/banner-2.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/acerca-de-nosotros/",
+        "https://www.indiainolvidable.com/contacto/",
+        "https://www.indiainolvidable.com/politica-de-privacidad/",
+        "https://www.indiainolvidable.com/terminos-y-condiciones/"
+      ],
+      "id": "b903249b9bd0",
+      "src": "/assets/reference/b903249b9bd0.jpg",
+      "thumb": "/assets/reference/b903249b9bd0-thumb.webp",
+      "width": 1920,
+      "height": 700,
+      "digest": "d73329cac58d9087ff5f0b7fa63778ecac92f2141cb5730473157c93bcbec285",
+      "title": "A Desert Sunrise",
+      "category": "nature",
+      "caption": "Warm morning light over an open desert landscape."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/caption.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/real-rajasthan/"
+      ],
+      "id": "b6211cbddc2a",
+      "src": "/assets/reference/b6211cbddc2a.jpg",
+      "thumb": "/assets/reference/b6211cbddc2a-thumb.webp",
+      "width": 500,
+      "height": 400,
+      "digest": "15f7c03b752b8beb0c727f5477bc09cb8cecb779c4a5ced38019d84f64a1c57a",
+      "title": "The Grandeur of Amber",
+      "category": "heritage",
+      "caption": "Amber Fort rising above a colorful gathering."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/delhi1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/"
+      ],
+      "id": "f4a7225c0fef",
+      "src": "/assets/reference/f4a7225c0fef.jpg",
+      "thumb": "/assets/reference/f4a7225c0fef-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "466bd236a1ce26108e9a06d947ebcdf0c7c67b8f152e496e56fdedc071479f8a",
+      "title": "India Gate at Sunset",
+      "category": "heritage",
+      "caption": "Delhi’s India Gate framed by warm evening light."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/iko.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/"
+      ],
+      "id": "edbcdcdcb576",
+      "src": "/assets/reference/edbcdcdcb576.jpg",
+      "thumb": "/assets/reference/edbcdcdcb576-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "e83fb4eb1b113dccf0cf23f98cb4a9d4ea32d66e4d0f920ad47f823b5404e3db",
+      "title": "A First Glimpse of the Taj",
+      "category": "heritage",
+      "caption": "The Taj Mahal seen through an ornate arched gateway."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/image288.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/"
+      ],
+      "id": "285971af57db",
+      "src": "/assets/reference/285971af57db.jpg",
+      "thumb": "/assets/reference/285971af57db-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "113c15e22b640fda576e21f2a88196c5c9d9115df8f7672fd1932b9830b94cdb",
+      "title": "Mumbai by the Water",
+      "category": "heritage",
+      "caption": "The Gateway of India and the waterfront in Mumbai."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/imah.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/"
+      ],
+      "id": "5aac8180f8ec",
+      "src": "/assets/reference/5aac8180f8ec.jpg",
+      "thumb": "/assets/reference/5aac8180f8ec-thumb.webp",
+      "width": 640,
+      "height": 964,
+      "digest": "61807d5b032a01ec0c644b9eceedbb9cb15e164851ff710ba0723fc1a70237db",
+      "title": "A Colorful Fort Excursion",
+      "category": "moments",
+      "caption": "Visitors on a decorated elephant near historic fort architecture."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/imji-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/"
+      ],
+      "id": "c62cce7deaa5",
+      "src": "/assets/reference/c62cce7deaa5.jpg",
+      "thumb": "/assets/reference/c62cce7deaa5-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "760aa9858a1e64f4b3f50c52dbcae891b9fa45a5ee23fd32140d7ae5167bc4a7",
+      "title": "Stone-Carved Heritage",
+      "category": "heritage",
+      "caption": "Intricate stone architecture at the Ellora cave complex."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/imji.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/"
+      ],
+      "id": "0423a820fcb7",
+      "src": "/assets/reference/0423a820fcb7.jpg",
+      "thumb": "/assets/reference/0423a820fcb7-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "156e044a2b2ffbcf8df20f089b8e1db9a8d71ec28e21a262a21f95291a358575",
+      "title": "A Palace Through the Lens",
+      "category": "moments",
+      "caption": "A traveler photographing ornate palace architecture."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/immm.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/descubrir-esencia-de-la-india/",
+        "https://www.indiainolvidable.com/tour/los-grandes-templos-con-las-playas/",
+        "https://www.indiainolvidable.com/tour/majestuso-rajasthan-con-safari-de-camello/",
+        "https://www.indiainolvidable.com/tour/real-rajasthan/",
+        "https://www.indiainolvidable.com/tour/safari-de-los-tigres/",
+        "https://www.indiainolvidable.com/tour/trainglo-de-oro-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-amritsar/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-nepal/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-yoga-y-meditacion-haridwar-rishikesh/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro/",
+        "https://www.indiainolvidable.com/tour/viaje-al-norte-y-centro-de-la-india-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico-de-la-india/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico/",
+        "https://www.indiainolvidable.com/tour/viaje-por-india-increible/",
+        "https://www.indiainolvidable.com/trainglo-de-oro/"
+      ],
+      "id": "ba604bbcf786",
+      "src": "/assets/reference/ba604bbcf786.jpg",
+      "thumb": "/assets/reference/ba604bbcf786-thumb.webp",
+      "width": 612,
+      "height": 359,
+      "digest": "758a0feacd28804e774c4251d976b30b8ad021daa4eb88613f6800c97e2d0d40",
+      "title": "India Gate Under an Open Sky",
+      "category": "heritage",
+      "caption": "India Gate beneath a sky filled with clouds and birds."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/rajasthan-tourism.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/real-rajasthan/"
+      ],
+      "id": "ae2f8b6862d7",
+      "src": "/assets/reference/ae2f8b6862d7.jpg",
+      "thumb": "/assets/reference/ae2f8b6862d7-thumb.webp",
+      "width": 900,
+      "height": 600,
+      "digest": "07a8cb1129f4d51c8821ac30a27c676ffbc9188795d7e09e1adba6229d1e122f",
+      "title": "Golden Pavilions by the Lake",
+      "category": "heritage",
+      "caption": "Sandstone pavilions reflected in still water."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/real-rj1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/real-rajasthan/",
+        "https://www.indiainolvidable.com/tour/trainglo-de-oro-con-varanasi/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "9cf850dbb2c6",
+      "src": "/assets/reference/9cf850dbb2c6.jpg",
+      "thumb": "/assets/reference/9cf850dbb2c6-thumb.webp",
+      "width": 1024,
+      "height": 682,
+      "digest": "132ec036fbae668594b8a721e777cf55383649b517f0427bb94d8fe025b6c219",
+      "title": "Lakeside Silhouettes",
+      "category": "nature",
+      "caption": "A domed pavilion silhouetted against the sunset."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/11/royal-rajasthan-tour.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/real-rajasthan/"
+      ],
+      "id": "ca5fe2268191",
+      "src": "/assets/reference/ca5fe2268191.jpg",
+      "thumb": "/assets/reference/ca5fe2268191-thumb.webp",
+      "width": 750,
+      "height": 600,
+      "digest": "ed156da84b272ac5603b373eacb935faba78fc1c5b11da64875716b5d03046cd",
+      "title": "Rajasthan’s Lakeside Architecture",
+      "category": "heritage",
+      "caption": "Ornate pavilions standing beside a tranquil lake."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/descubrir-esencia-de-la-india/",
+        "https://www.indiainolvidable.com/tour/safari-de-los-tigres/",
+        "https://www.indiainolvidable.com/tour/trainglo-de-oro-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro/"
+      ],
+      "id": "efa874cc7c07",
+      "src": "/assets/reference/efa874cc7c07.jpg",
+      "thumb": "/assets/reference/efa874cc7c07-thumb.webp",
+      "width": 1024,
+      "height": 682,
+      "digest": "5489b55636ae6b7f7c80d66a9e5656a57150187643aa3d90a8ad11242fa4fedc",
+      "title": "A Monumental Delhi Morning",
+      "category": "heritage",
+      "caption": "A view of India Gate in warm daylight."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/269814543_4850553871663223_9117284721648227669_n.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/galeria-de-clientes/"
+      ],
+      "id": "1cd9c8eda044",
+      "src": "/assets/reference/1cd9c8eda044.jpg",
+      "thumb": "/assets/reference/1cd9c8eda044-thumb.webp",
+      "width": 1080,
+      "height": 400,
+      "digest": "a6710eb8f7ffd27a2246c561c04eac201f44743b92ba63e6855cd1c5ceb09e90",
+      "title": "Shared Memories at the Taj",
+      "category": "moments",
+      "caption": "A group facing the Taj Mahal from its gardens."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/Golden-Triangle-Tour-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/trainglo-de-oro/"
+      ],
+      "id": "38087f518070",
+      "src": "/assets/reference/38087f518070.jpg",
+      "thumb": "/assets/reference/38087f518070-thumb.webp",
+      "width": 1200,
+      "height": 501,
+      "digest": "41c7d45755b3b6c496310c63c15ea5e8f0d83ae7bd2480526ce124dc61f41de8",
+      "title": "Three Cities, One Journey",
+      "category": "heritage",
+      "caption": "A collage of Delhi, Agra and Jaipur landmarks."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/Mandawa-ok.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/descubrir-esencia-de-la-india/",
+        "https://www.indiainolvidable.com/tour/viaje-al-norte-y-centro-de-la-india-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico-de-la-india/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico/"
+      ],
+      "id": "b29a59d340cb",
+      "src": "/assets/reference/b29a59d340cb.jpg",
+      "thumb": "/assets/reference/b29a59d340cb-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "a4fa297c8e84f0da6b5f4facabfb7509d18005f43486b52eb8207ac9d2fafbdf",
+      "title": "Mandawa’s Royal Architecture",
+      "category": "heritage",
+      "caption": "An ornate heritage building and courtyard in Mandawa."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/Varanasi-img-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/viaje-al-norte-y-centro-de-la-india-con-varanasi/"
+      ],
+      "id": "adb594dd524a",
+      "src": "/assets/reference/adb594dd524a.jpg",
+      "thumb": "/assets/reference/adb594dd524a-thumb.webp",
+      "width": 612,
+      "height": 407,
+      "digest": "395ff69dc6ee8b4a90398097c3d4406b37472a1f5445bfa71aa80b421eca2728",
+      "title": "Varanasi in Twilight",
+      "category": "spiritual",
+      "caption": "The Varanasi riverfront beneath a vivid twilight sky."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/ganga-ghats-5268994_1280.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/"
+      ],
+      "id": "590d53a19d01",
+      "src": "/assets/reference/590d53a19d01.jpg",
+      "thumb": "/assets/reference/590d53a19d01-thumb.webp",
+      "width": 1280,
+      "height": 853,
+      "digest": "4a91620f717c05717e0b415d7965a30b28c7756dabba1ac3e77cdd5c0d1d7d2a",
+      "title": "Life Along the Ghats",
+      "category": "spiritual",
+      "caption": "Historic buildings, boats and steps along the Ganges."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/im-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/descubrir-esencia-de-la-india/",
+        "https://www.indiainolvidable.com/tour/los-grandes-templos-con-las-playas/",
+        "https://www.indiainolvidable.com/tour/majestuso-rajasthan-con-safari-de-camello/",
+        "https://www.indiainolvidable.com/tour/viaje-al-norte-y-centro-de-la-india-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico-de-la-india/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico/",
+        "https://www.indiainolvidable.com/tour/viaje-por-india-increible/"
+      ],
+      "id": "511422e829b8",
+      "src": "/assets/reference/511422e829b8.jpg",
+      "thumb": "/assets/reference/511422e829b8-thumb.webp",
+      "width": 612,
+      "height": 407,
+      "digest": "f5a3a0637bcb61a7c5340e95c4a500386f2b620a82e55118239872af9176744a",
+      "title": "The Pink City After Dark",
+      "category": "heritage",
+      "caption": "Hawa Mahal and its detailed facade in evening light."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/image.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/tour/descubrir-esencia-de-la-india/",
+        "https://www.indiainolvidable.com/tour/los-grandes-templos-con-las-playas/",
+        "https://www.indiainolvidable.com/tour/majestuso-rajasthan-con-safari-de-camello/",
+        "https://www.indiainolvidable.com/tour/real-rajasthan/",
+        "https://www.indiainolvidable.com/tour/safari-de-los-tigres/",
+        "https://www.indiainolvidable.com/tour/trainglo-de-oro-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-amritsar/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-nepal/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-yoga-y-meditacion-haridwar-rishikesh/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro/",
+        "https://www.indiainolvidable.com/tour/viaje-al-norte-y-centro-de-la-india-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico-de-la-india/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico/",
+        "https://www.indiainolvidable.com/tour/viaje-por-india-increible/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "c89b25cdbdc0",
+      "src": "/assets/reference/c89b25cdbdc0.jpg",
+      "thumb": "/assets/reference/c89b25cdbdc0-thumb.webp",
+      "width": 1024,
+      "height": 683,
+      "digest": "1279931f1df60d82dc16d4e8cec5787661ec1e6f09c025449c29cddc7fc4b904",
+      "title": "A Temple Visit",
+      "category": "spiritual",
+      "caption": "People gathering near a temple and local market."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/india-4051753_1280.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/"
+      ],
+      "id": "8aaf9ac8a253",
+      "src": "/assets/reference/8aaf9ac8a253.jpg",
+      "thumb": "/assets/reference/8aaf9ac8a253-thumb.webp",
+      "width": 1280,
+      "height": 748,
+      "digest": "b76eb0d110b796d9b3c69f39491b005ba4587f3b5b973768b9b02cbaa50deefa",
+      "title": "Golden Light at the Taj Mahal",
+      "category": "heritage",
+      "caption": "The Taj Mahal bathed in warm low sunlight."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-1133636960-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/tour/descubrir-esencia-de-la-india/",
+        "https://www.indiainolvidable.com/tour/los-grandes-templos-con-las-playas/",
+        "https://www.indiainolvidable.com/tour/majestuso-rajasthan-con-safari-de-camello/",
+        "https://www.indiainolvidable.com/tour/real-rajasthan/",
+        "https://www.indiainolvidable.com/tour/safari-de-los-tigres/",
+        "https://www.indiainolvidable.com/tour/trainglo-de-oro-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-amritsar/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-nepal/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-yoga-y-meditacion-haridwar-rishikesh/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro/",
+        "https://www.indiainolvidable.com/tour/viaje-al-norte-y-centro-de-la-india-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico-de-la-india/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico/",
+        "https://www.indiainolvidable.com/tour/viaje-por-india-increible/",
+        "https://www.indiainolvidable.com/trainglo-de-oro/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "5572b5c92e20",
+      "src": "/assets/reference/5572b5c92e20.jpg",
+      "thumb": "/assets/reference/5572b5c92e20-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "720ff54e5679624bcf31a66cbbc98d49cbbcd81a38efa07fad29b3c25b227f7c",
+      "title": "Evening Aarti on the Ganges",
+      "category": "spiritual",
+      "caption": "An evening ritual with lamps beside the river."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-1150371704-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-nepal/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-yoga-y-meditacion-haridwar-rishikesh/"
+      ],
+      "id": "ba67dfa4e040",
+      "src": "/assets/reference/ba67dfa4e040.jpg",
+      "thumb": "/assets/reference/ba67dfa4e040-thumb.webp",
+      "width": 612,
+      "height": 407,
+      "digest": "1047f86a6d8f234ffe254f23c08cb4003c14aa2b910e62658f2a5d7c8538c1a5",
+      "title": "A Quiet Spiritual Moment",
+      "category": "spiritual",
+      "caption": "A statue of Shiva with a colorful riverside backdrop."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-1218957748-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-nepal/"
+      ],
+      "id": "16e036d1a8fd",
+      "src": "/assets/reference/16e036d1a8fd.jpg",
+      "thumb": "/assets/reference/16e036d1a8fd-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "41415300adaa62e1a82e7ac633e5680e580c913a6407044c09fb62c97a34efa5",
+      "title": "Adventure on the River",
+      "category": "nature",
+      "caption": "A group navigating river rapids in a raft."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-1345570628-612x612-2.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/safari-de-los-tigres/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro/"
+      ],
+      "id": "946ade2547a3",
+      "src": "/assets/reference/946ade2547a3.jpg",
+      "thumb": "/assets/reference/946ade2547a3-thumb.webp",
+      "width": 612,
+      "height": 412,
+      "digest": "45a7ae1497509a97722a5b792bbeb9cdeb8d39e34767db1a6009ed0febe19350",
+      "title": "Temple Architecture in Detail",
+      "category": "spiritual",
+      "caption": "An expansive temple complex with intricate carved details."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-1396670223-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/majestuso-rajasthan-con-safari-de-camello/"
+      ],
+      "id": "503f3254c6ef",
+      "src": "/assets/reference/503f3254c6ef.jpg",
+      "thumb": "/assets/reference/503f3254c6ef-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "cec8a7acc67b73f57e61b6a94ff0f4dd5acdec7024627067f48f174eb52871aa",
+      "title": "The Colosseum, Rome",
+      "category": "beyond",
+      "caption": "Rome’s ancient amphitheatre and its layered stone arches."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-469532554-612x612-2.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/trainglo-de-oro/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "39ec36d366d1",
+      "src": "/assets/reference/39ec36d366d1.jpg",
+      "thumb": "/assets/reference/39ec36d366d1-thumb.webp",
+      "width": 612,
+      "height": 345,
+      "digest": "e3cb32db4a4c40135630b926901d573cbfa60c5eda8be0cb3800b33e353e4a79",
+      "title": "Kathmandu’s Historic Square",
+      "category": "beyond",
+      "caption": "Traditional tiered temples in a historic Kathmandu square."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-471052720-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com",
+        "https://www.indiainolvidable.com/",
+        "https://www.indiainolvidable.com/tour/descubrir-esencia-de-la-india/",
+        "https://www.indiainolvidable.com/tour/los-grandes-templos-con-las-playas/",
+        "https://www.indiainolvidable.com/tour/majestuso-rajasthan-con-safari-de-camello/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-amritsar/",
+        "https://www.indiainolvidable.com/tour/viaje-al-norte-y-centro-de-la-india-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico-de-la-india/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico/",
+        "https://www.indiainolvidable.com/tour/viaje-por-india-increible/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "fbb5fa313f82",
+      "src": "/assets/reference/fbb5fa313f82.jpg",
+      "thumb": "/assets/reference/fbb5fa313f82-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "878fd87eb1afa3f5fd67d901ff72af34373c457869f47e4dc176f47558e1bfaf",
+      "title": "Delhi at Dusk",
+      "category": "heritage",
+      "caption": "India Gate and a nearby canopy silhouetted at dusk."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-489344500-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/trainglo-de-oro-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-nepal/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-yoga-y-meditacion-haridwar-rishikesh/"
+      ],
+      "id": "37d47846dacb",
+      "src": "/assets/reference/37d47846dacb.jpg",
+      "thumb": "/assets/reference/37d47846dacb-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "dab5170a2d9ea80b37976bccde5938506d7418d367ceff4f44264a56a9725288",
+      "title": "Humayun’s Tomb",
+      "category": "heritage",
+      "caption": "The Mughal monument framed by trees and its garden."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-489348944-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/safari-de-los-tigres/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro/"
+      ],
+      "id": "87206f63d618",
+      "src": "/assets/reference/87206f63d618.jpg",
+      "thumb": "/assets/reference/87206f63d618-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "f00f699ca6896ea13eee0ea134a50e71718078e7e7d5d3c14f395de8cb5f1a3b",
+      "title": "Garden Paths & Historic Domes",
+      "category": "heritage",
+      "caption": "A domed historic structure in a sunlit garden."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-498489079-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/safari-de-los-tigres/",
+        "https://www.indiainolvidable.com/tour/trainglo-de-oro-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-amritsar/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-nepal/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-yoga-y-meditacion-haridwar-rishikesh/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro/"
+      ],
+      "id": "c89333953539",
+      "src": "/assets/reference/c89333953539.jpg",
+      "thumb": "/assets/reference/c89333953539-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "701136128faa0b19f83d2df839675f4ca5cfdf472b6a385ec1ad8277f8fa962e",
+      "title": "The Taj Mahal in the Water",
+      "category": "heritage",
+      "caption": "A reflection of the Taj Mahal and visitors along its gardens."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-870352486-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/trainglo-de-oro-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro/"
+      ],
+      "id": "8c674e21c390",
+      "src": "/assets/reference/8c674e21c390.jpg",
+      "thumb": "/assets/reference/8c674e21c390-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "f2c88cb0f210cd9172bc4fb550ab7011f148b821c34e342b2b1533f8821fb332",
+      "title": "A Walk Through Historic Gardens",
+      "category": "heritage",
+      "caption": "Stone monuments, green lawns and garden paths."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/istockphoto-943663158-612x612-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/triangulo-de-oro-con-amritsar/"
+      ],
+      "id": "6397d1d0e9d7",
+      "src": "/assets/reference/6397d1d0e9d7.jpg",
+      "thumb": "/assets/reference/6397d1d0e9d7-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "0e892b47b7fc58539f5acc3a36f19c26ef406fd2641d7fb8604c86cfd69e1210",
+      "title": "Amritsar’s Golden Sanctuary",
+      "category": "spiritual",
+      "caption": "The Golden Temple across the calm waters of its sacred pool."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/mun.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/los-grandes-templos-con-las-playas/",
+        "https://www.indiainolvidable.com/tour/viaje-por-india-increible/",
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "f943d4c2bfc4",
+      "src": "/assets/reference/f943d4c2bfc4.jpg",
+      "thumb": "/assets/reference/f943d4c2bfc4-thumb.webp",
+      "width": 612,
+      "height": 414,
+      "digest": "4beb767905ff23941ac6a7dd0047c95a4d759bee4a06ce7d9d69561c5d4ac3cf",
+      "title": "Mumbai’s Landmark Waterfront",
+      "category": "heritage",
+      "caption": "The domes and facades of the Taj Mahal Palace hotel."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/omm.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/tour/descubrir-esencia-de-la-india/",
+        "https://www.indiainolvidable.com/tour/los-grandes-templos-con-las-playas/",
+        "https://www.indiainolvidable.com/tour/majestuso-rajasthan-con-safari-de-camello/",
+        "https://www.indiainolvidable.com/tour/viaje-al-norte-y-centro-de-la-india-con-varanasi/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico-de-la-india/",
+        "https://www.indiainolvidable.com/tour/viaje-clasico-y-mistico/",
+        "https://www.indiainolvidable.com/tour/viaje-por-india-increible/"
+      ],
+      "id": "c6fcda71b0ed",
+      "src": "/assets/reference/c6fcda71b0ed.jpg",
+      "thumb": "/assets/reference/c6fcda71b0ed-thumb.webp",
+      "width": 612,
+      "height": 408,
+      "digest": "b70d7b5d80bc19d9eec665be4a97b333c564cebefbc2030dc53d1d388ce0fd91",
+      "title": "Ellora from Above",
+      "category": "heritage",
+      "caption": "The rock-cut courtyard and stone structures of Ellora."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2023/12/sahil-pandita-bzyNv2ObCHY-unsplash-1.jpg",
+      "alt": "",
+      "pages": [
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "e648cbe469ff",
+      "src": "/assets/reference/e648cbe469ff.jpg",
+      "thumb": "/assets/reference/e648cbe469ff-thumb.webp",
+      "width": 1920,
+      "height": 1280,
+      "digest": "e9b2e017f066cccc0cb0c70b6d698b0728689b7be4cfb5f10b1309d306a1e22a",
+      "title": "Stillness at Sunset",
+      "category": "nature",
+      "caption": "A quiet moment looking out toward a colorful sunset."
+    },
+    {
+      "url": "https://www.indiainolvidable.com/wp-content/uploads/2024/02/415118374_755792093241946_2126116168781774014_n.jpg",
+      "alt": "Clinte India Inolvidable",
+      "pages": [
+        "https://www.indiainolvidable.com/viajes-a-la-india/"
+      ],
+      "id": "ee860987d3d6",
+      "src": "/assets/reference/ee860987d3d6.jpg",
+      "thumb": "/assets/reference/ee860987d3d6-thumb.webp",
+      "width": 1774,
+      "height": 1714,
+      "digest": "f4fffc406559432e0318818e8d625f1f1328dcce4d02f7c8ad5e2d8fb4a39a9f",
+      "title": "A Colorful Visit to Agra",
+      "category": "moments",
+      "caption": "A group portrait with the Taj Mahal in the background."
+    }
+  ]
+}
