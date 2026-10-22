@@ -18,7 +18,7 @@ Check with `node --check dist/app.js` and `python3 scripts/check-site.py`.
 
 ## Verification
 
-All 107 pages passed local link, image reference, H1 and image alternative text checks. Desktop Safari inspection covered destination rendering and the two-step planner, including preservation of destination and budget on back navigation. Mobile CSS is implemented but not visually verified on a mobile viewport.
+All 107 pages passed local link, image reference, H1 and image alternative text checks. Desktop Safari inspection covered destination rendering and the two-step planner, including preservation of destination and budget on back navigation. Mobile layouts were previewed in Safari using 320px and 390px frames for the homepage, gallery and trip planner; the mobile navigation was checked. Physical-device testing remains outstanding.
 
 ## Remaining integrations
 
