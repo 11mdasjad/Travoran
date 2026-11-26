@@ -9,29 +9,85 @@ const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const escapeHTML=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let favorites=[];try{const saved=JSON.parse(localStorage.getItem('travoran-favorites')||'[]');if(Array.isArray(saved))favorites=saved.filter(i=>Number.isInteger(i)&&tours[i]);}catch{}
 function imageCard(name,sub,key,href){return `<a class="image-card" href="${href}"><img src="${photo(images[key])}" alt="${escapeHTML(name)}" loading="lazy" width="600" height="440"><span class="caption"><b>${name}</b><small>${sub}</small><span class="arrow">↗</span></span></a>`}
-function tourCard(t,i){return `<article class="package"><a class="package-photo" href="/tours/${slug(t[0])}/"><img src="${photo(images[t[4]])}" alt="${t[0]}" loading="lazy" width="600" height="400"></a><button class="favorite" data-favorite="${i}" aria-label="Save ${t[0]}" aria-pressed="${favorites.includes(i)}">${favorites.includes(i)?'♥':'♡'}</button><div class="package-body"><div class="meta">${t[1]} DAYS · PRIVATE ITINERARY</div><h3><a href="/tours/${slug(t[0])}/">${t[0]}</a></h3><div class="tour-route">${t[2]}</div><p>${t[3]}</p><div class="package-actions"><a href="/tours/${slug(t[0])}/">View Itinerary</a><a class="gold" href="/plan-your-trip/?destination=${encodeURIComponent(t[2])}">Plan This Trip →</a></div></div></article>`}
+function tourCard(t,i){return `<article class="package"><a class="package-photo" href="/tours/${slug(t[0])}/"><img src="${photo(images[t[4]])}" alt="${t[0]}" loading="lazy" width="600" height="400"></a><button class="favorite" data-favorite="${i}" aria-label="Save ${t[0]}" aria-pressed="${favorites.includes(i)}">${favorites.includes(i)?'♥':'♡'}</button><div class="package-body"><div class="meta">${t[1]} DAYS · PRIVATE ITINERARY</div><h3><a href="/tours/${slug(t[0])}/">${t[0]}</a></h3><div class="tour-route">${t[2]}</div><p>${t[3]}</p><div class="package-actions"><a href="/tours/${slug(t[0])}/">View Itinerary</a><a class="gold" href="/plan-your-trip/?destination=${encodeURIComponent(t[2])}">Plan This Trip</a></div></div></article>`}
 if($('#destinations-grid'))$('#destinations-grid').innerHTML=destinations.slice(0,4).map(d=>imageCard(...d.slice(0,3),'/destinations/'+slug(d[0])+'/')).join('');
 if($('#destination'))$('#destination').innerHTML+=destinations.map(d=>`<option>${d[0]}</option>`).join('');
 if($('#packages-grid'))$('#packages-grid').innerHTML=tours.slice(0,3).map(tourCard).join('');
 if($('#experiences-grid'))$('#experiences-grid').innerHTML=experiences.slice(0,4).map(d=>imageCard(...d,'/experiences/'+slug(d[0])+'/')).join('');
-if($('#stories-grid'))$('#stories-grid').innerHTML=stories.slice(0,3).map(s=>`<a class="story" href="/guides/${slug(s[0])}/"><img src="${photo(images[s[3]])}" alt="${s[0]}" loading="lazy" width="600" height="400"><div><small>${s[1]}</small><h3>${s[0]}</h3><span>Read the guide →</span></div></a>`).join('');
+if($('#stories-grid'))$('#stories-grid').innerHTML=stories.slice(0,3).map(s=>`<a class="story" href="/guides/${slug(s[0])}/"><img src="${photo(images[s[3]])}" alt="${s[0]}" loading="lazy" width="600" height="400"><div><small>${s[1]}</small><h3>${s[0]}</h3><span>Read the guide</span></div></a>`).join('');
 if($('#year'))$('#year').textContent=new Date().getFullYear();
 const current=location.pathname;
 document.querySelectorAll('nav a').forEach(a=>{const route=a.getAttribute('href');const active=route==='/'?current==='/':current.startsWith(route);a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');});
-$('.menu')?.addEventListener('click',()=>{const active=$('nav').classList.toggle('open');$('.menu').setAttribute('aria-expanded',active);$('.menu').setAttribute('aria-label',active?'Close navigation':'Open navigation');});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('nav')?.classList.remove('open');$('.menu')?.setAttribute('aria-expanded','false');}});
+const menuButton=$('.menu'), siteNav=$('#site-nav');
+function setMenuOpen(open){siteNav?.classList.toggle('open',open);menuButton?.setAttribute('aria-expanded',String(open));menuButton?.setAttribute('aria-label',open?'Close navigation':'Open navigation');}
+menuButton?.addEventListener('click',()=>setMenuOpen(!siteNav?.classList.contains('open')));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&siteNav?.classList.contains('open')){setMenuOpen(false);menuButton?.focus();}});
+document.addEventListener('click',e=>{if(!e.target.closest('.travel-header')||e.target.closest('#site-nav a'))setMenuOpen(false);});
+window.matchMedia('(min-width: 961px)').addEventListener('change',e=>{if(e.matches)setMenuOpen(false);});
 function toast(message){$('#toast').textContent=message;$('#toast').classList.add('show');setTimeout(()=>$('#toast').classList.remove('show'),2400);}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-favorite]');if(b){const i=Number(b.dataset.favorite);favorites=favorites.includes(i)?favorites.filter(x=>x!==i):[...favorites,i];try{localStorage.setItem('travoran-favorites',JSON.stringify(favorites));}catch{}b.setAttribute('aria-pressed',favorites.includes(i));b.textContent=favorites.includes(i)?'♥':'♡';toast(favorites.includes(i)?'Saved to your journeys':'Removed from saved journeys');}
  const filter=e.target.closest('[data-gallery-filter]');if(filter){document.querySelectorAll('[data-gallery-filter]').forEach(x=>{x.classList.toggle('selected',x===filter);x.setAttribute('aria-pressed',x===filter);});}
 });
 if($('#saved-journeys'))$('#saved-journeys').innerHTML=favorites.length?`<div class="package-grid">${favorites.map(i=>tourCard(tours[i],i)).join('')}</div>`:'<div class="empty-state"><span>♡</span><h2>Your next journey is waiting.</h2><p>Save a tour with the heart button to keep your favorite ideas together.</p><a class="gold" href="/tours/">Explore Tours →</a></div>';
 const params=new URLSearchParams(location.search);
-if($('#tour-list')){const filter=$('#tour-destination');filter.value=params.get('destination')||'';function update(){const term=filter.value.toLowerCase();const matches=tours.map((t,i)=>({t,i})).filter(({t})=>!term||t.join(' ').toLowerCase().includes(term));$('#tour-list').innerHTML=matches.map(({t,i})=>tourCard(t,i)).join('')||'<div class="empty-state"><h2>A journey made just for you.</h2><p>There is no suggested package for this selection yet. Create a custom trip request instead.</p><a class="gold" href="/plan-your-trip/?destination='+encodeURIComponent(filter.value)+'">Customize My Trip →</a></div>';$('#result-count').textContent=matches.length+' suggested journeys';}filter.addEventListener('change',update);update();}
+if ($('#tour-list')) {
+  const filter = $('#tour-destination');
+  filter.value = params.get('destination') || '';
+  const styles = {
+    'Cultural & Heritage': ['agra', 'rajasthan', 'varanasi'],
+    'Adventure & Trekking': ['mountain'],
+    'Spiritual & Pilgrimage': ['varanasi'],
+    'Family Holidays': ['agra', 'rajasthan', 'kerala', 'mountain'],
+    'Luxury Escapes': ['rajasthan', 'kerala']
+  };
+  const style = styles[params.get('style')];
+  function update() {
+    const term = filter.value.toLowerCase();
+    const matches = tours.map((t, i) => ({t, i})).filter(({t}) =>
+      (!term || t.join(' ').toLowerCase().includes(term)) && (!style || style.includes(t[4]))
+    );
+    $('#tour-list').innerHTML = matches.map(({t, i}) => tourCard(t, i)).join('') ||
+      '<div class="empty-state"><h2>A journey made just for you.</h2><p>There is no suggested package for this selection yet. Create a custom trip request instead.</p><a class="gold" href="/plan-your-trip/?destination=' + encodeURIComponent(filter.value) + '">Customize My Trip</a></div>';
+    $('#result-count').textContent = matches.length + (matches.length === 1 ? ' suggested journey' : ' suggested journeys') + (style ? ' · ' + params.get('style') : '');
+    try {
+      const preferences = JSON.parse(sessionStorage.getItem('travoran-trip-preferences') || '{}');
+      if (preferences && typeof preferences === 'object' && !Array.isArray(preferences)) {
+        preferences.destination = filter.value;
+        sessionStorage.setItem('travoran-trip-preferences', JSON.stringify(preferences));
+      }
+    } catch {}
+  }
+  filter.addEventListener('change', update);
+  update();
+}
 if($('#site-search')){const items=[...destinations.map(d=>[d[0],d[3],'/destinations/'+slug(d[0])+'/']),...tours.map(t=>[t[0],t[3],'/tours/'+slug(t[0])+'/']),...experiences.map(x=>[x[0],x[1],'/experiences/'+slug(x[0])+'/']),...stories.map(x=>[x[0],x[4],'/guides/'+slug(x[0])+'/'])];const input=$('#site-search');function search(){const q=input.value.trim().toLowerCase();const matches=q?items.filter(x=>x.join(' ').toLowerCase().includes(q)):[];$('#search-results').innerHTML=q?(matches.length?matches.map(x=>`<a class="search-result" href="${x[2]}"><h2>${x[0]} <span>→</span></h2><p>${x[1]}</p></a>`).join(''):'<p class="empty-state">No matching journeys. Try a destination, tour name, or experience.</p>'):'<p class="search-hint">Try “Kerala”, “heritage”, or “Golden Triangle”.</p>';$('#search-count').textContent=q?matches.length+' results':'';}input.value=params.get('q')||'';input.addEventListener('input',search);search();}
 const planner=$('#trip-planner');if(planner){const dest=planner.elements.destination;dest.value=params.get('destination')||'';const date=planner.elements.date;const now=new Date();date.min=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');let step=1;const sections=[...planner.querySelectorAll('fieldset')];function showStep(n){step=n;sections.forEach((s,i)=>s.hidden=i!==n-1);document.querySelectorAll('[data-step]').forEach(x=>{x.classList.toggle('current',+x.dataset.step===n);x.classList.toggle('complete',+x.dataset.step<n);});$('#planner-status').textContent=`Step ${n} of 2`;sections[n-1].querySelector('input,select')?.focus();}$('#planner-next').addEventListener('click',()=>{for(const control of sections[0].querySelectorAll('input,select,textarea')){if(!control.reportValidity())return;}showStep(2);});$('#planner-back').addEventListener('click',()=>showStep(1));planner.addEventListener('submit',e=>{e.preventDefault();if(step!==2)return;for(const control of planner.querySelectorAll('input,select,textarea')){if(!control.checkValidity()){showStep(control.closest('fieldset')===sections[0]?1:2);control.reportValidity();return;}}const data=Object.fromEntries(new FormData(planner));const url=createWhatsAppLink(data);$('#whatsapp-reopen').href=url;$('#request-complete').hidden=false;location.assign(url);});}
 // Carry the trip finder's preferences into the dedicated planner.
 $('#finder')?.addEventListener('submit',e=>{try{sessionStorage.setItem('travoran-trip-preferences',JSON.stringify(Object.fromEntries(new FormData(e.target))));}catch{}});
-if(planner){try{const prefs=JSON.parse(sessionStorage.getItem('travoran-trip-preferences')||'{}');if(!planner.elements.destination.value)planner.elements.destination.value=prefs.destination||'';if(prefs.date&&prefs.date>=planner.elements.date.min)planner.elements.date.value=prefs.date;if(prefs.travelers)planner.elements.travelers.value=prefs.travelers;if(prefs.style&&prefs.style!=='Any')planner.elements.requests.value='Preferred travel style: '+prefs.style;}catch{}planner.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName!=='TEXTAREA'&&!planner.querySelector('fieldset').hidden){e.preventDefault();$('#planner-next').click();}});}
+if (planner) {
+  let preferences = {};
+  try {
+    const stored = JSON.parse(sessionStorage.getItem('travoran-trip-preferences') || '{}');
+    if (stored && typeof stored === 'object' && !Array.isArray(stored)) preferences = stored;
+  } catch {}
+  for (const key of ['destination', 'date', 'travelers', 'style', 'service']) {
+    if (params.has(key)) preferences[key] = params.get(key);
+  }
+  if (!planner.elements.destination.value) planner.elements.destination.value = preferences.destination || '';
+  if (preferences.date && preferences.date >= planner.elements.date.min) planner.elements.date.value = preferences.date;
+  if ([...planner.elements.travelers.options].some(option => option.value === preferences.travelers)) planner.elements.travelers.value = preferences.travelers;
+  const requests = [];
+  const serviceNames = {hotels: 'Hotel assistance', transport: 'Private transport / airport transfer', guides: 'Local tour guide', custom: 'Custom itinerary'};
+  if (serviceNames[preferences.service]) requests.push('Requested service: ' + serviceNames[preferences.service]);
+  if (preferences.style && preferences.style !== 'Any') requests.push('Preferred travel style: ' + preferences.style);
+  planner.elements.requests.value = requests.join('\n');
+  planner.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && event.target.tagName !== 'TEXTAREA' && !planner.querySelector('fieldset').hidden) {
+      event.preventDefault();
+      $('#planner-next').click();
+    }
+  });
+}
 // Paginate the image collection without loading a crowded wall of full-size photographs.
 if($('#reference-gallery')){const cards=[...document.querySelectorAll('#reference-gallery [data-gallery-category]')];let category='all',limit=12;function updateGallery(){const matches=cards.filter(c=>category==='all'||c.dataset.galleryCategory===category);cards.forEach(c=>c.hidden=true);matches.slice(0,limit).forEach(c=>c.hidden=false);$('#gallery-result-count').textContent=`Showing ${Math.min(limit,matches.length)} of ${matches.length} photographs`;$('#gallery-load-more').hidden=limit>=matches.length;}document.querySelectorAll('[data-gallery-filter]').forEach(b=>b.addEventListener('click',()=>{category=b.dataset.galleryFilter;limit=12;updateGallery();}));$('#gallery-load-more').addEventListener('click',()=>{limit+=12;updateGallery();});updateGallery();}
 

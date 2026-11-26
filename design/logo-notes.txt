@@ -1,0 +1,10 @@
+Travoran — Flight & Horizon
+
+Original SVG logo designed directly for the website. A folded flight symbol
+suggests a journey taking off, with a curved cyan trail and warm golden sun.
+The open silhouette replaces the boxed compass and stays clear at small sizes.
+
+Primary mark: dist/assets/travoran-mark.svg
+Color palette: white #FFFFFF, sky cyan #70DDFF, warm gold #FFC56B,
+on the shared brand blue #0643A9.
+Wordmark: travoran, with the existing Discover more. Travel better. tagline.
