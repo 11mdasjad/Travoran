@@ -68,7 +68,7 @@
     return `<a class="destination-tile" href="/destinations/${slug(destination[0])}/"><div><img src="${photo(images[key])}" alt="${escapeHTML(destination[0])}" loading="lazy" width="300" height="360"></div><h3>${destination[0]}</h3><small>${destination[1]}</small></a>`;
   }).join('');
 
-  const filterGroups = { all: [0, 3, 1], heritage: [0, 1], nature: [3, 4], spiritual: [2] };
+  const filterGroups = { all: [0, 3, 1, 2, 4], heritage: [0, 1], nature: [3, 4], spiritual: [2] };
   function renderTrips(filter) {
     const indices = filterGroups[filter];
     document.querySelector('#home-packages').innerHTML = indices.map(index => tourCard(tours[index], index)).join('');

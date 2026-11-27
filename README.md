@@ -53,3 +53,12 @@ Validation: generated all 106 detail pages, checked JavaScript syntax and valida
 The homepage uses an original world-landmark collage, a centered headline with two live action links, and a glass-style search panel with destination suggestions. `dist/banner.css` styles the homepage hero. `dist/site-shell.css` provides the same fixed blue navigation, responsive menu, page spacing, blue title banners, and rounded white panels across all 107 pages. The header remains visible while scrolling; page content and anchor targets have an offset matching its height. The optimized artwork is `dist/assets/world-travel-hero-v1.jpg`, generated using the built-in image tool; the exact prompt is saved in `design/banner-image-prompt.txt`.
 
 Verified the banner in Safari on desktop and in 320px, 390px and 768px frames. The mobile search opens the five suggested tour results. The existing local preview remains at http://localhost:4173.
+
+
+## Holiday package pricing and presentation
+
+The homepage and holiday listing now show all five journeys with nights/days, route highlights, planned services and INR pricing. The listing supports destination and budget filters plus price and duration sorting. Each itinerary has a price summary, a two-adult estimate, planned inclusions, exclusions and a package-specific enquiry link. The trip planner carries the package name, duration and indicative price into the editable request.
+
+Prices in `packageDetails` in `dist/app.js` are illustrative planning estimates supplied for this design, not verified supplier rates: Golden Triangle ₹24,999; Rajasthan ₹34,999; Varanasi ₹12,999; Kerala ₹27,999; Himalayas ₹29,999 per adult. They assume 2 adults on twin sharing and exclude flights, taxes and optional activities. The same source feeds generated detail pages; run `node scripts/build-pages.mjs` after editing pricing. Replace estimates and planning assumptions with the business's confirmed rates and inclusions before using them as selling prices.
+
+Validation: all 107 pages pass the existing local link, image and heading checks; JavaScript syntax checks pass. Functional checks covered price ordering, combined budget/destination filters and empty results. Safari inspection covered the package detail and enquiry prefill; 320px and 390px iframe previews covered package cards and mobile pricing. These are browser layout checks, not physical-device tests. Changes remain local and have not been deployed.
