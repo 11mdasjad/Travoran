@@ -1,6 +1,6 @@
-# TRAVORAN
+# TRAVORUN
 
-Travel website with a MakeMyTrip-inspired blue-and-white discovery layout and Travoran branding. Buildless HTML, CSS and JavaScript.
+Travel website with a MakeMyTrip-inspired blue-and-white discovery layout and Travorun branding. Buildless HTML, CSS and JavaScript.
 
 ## Included
 
@@ -62,3 +62,27 @@ The homepage and holiday listing now show all five journeys with nights/days, ro
 Prices in `packageDetails` in `dist/app.js` are illustrative planning estimates supplied for this design, not verified supplier rates: Golden Triangle ₹24,999; Rajasthan ₹34,999; Varanasi ₹12,999; Kerala ₹27,999; Himalayas ₹29,999 per adult. They assume 2 adults on twin sharing and exclude flights, taxes and optional activities. The same source feeds generated detail pages; run `node scripts/build-pages.mjs` after editing pricing. Replace estimates and planning assumptions with the business's confirmed rates and inclusions before using them as selling prices.
 
 Validation: all 107 pages pass the existing local link, image and heading checks; JavaScript syntax checks pass. Functional checks covered price ordering, combined budget/destination filters and empty results. Safari inspection covered the package detail and enquiry prefill; 320px and 390px iframe previews covered package cards and mobile pricing. These are browser layout checks, not physical-device tests. Changes remain local and have not been deployed.
+
+## Downloadable package PDFs
+
+Each package detail page has a **Download package PDF** link. Files in `dist/downloads/packages/` use an A4 quotation layout with navy text, an orange divider, pale-blue table headers, a right-aligned total, amount in words and a second page for the itinerary and coverage. They retain TRAVORUN branding and the existing illustrative rates; prices are based on 2 adults on twin sharing, with taxes and exclusions stated separately. The reference document's customer, tax, bank and solar-product information is not included.
+
+Regenerate after changing package data or prices:
+
+```sh
+python3 -m venv /tmp/travoran-pdf-venv
+/tmp/travoran-pdf-venv/bin/pip install -r scripts/requirements-pdf.txt
+/tmp/travoran-pdf-venv/bin/python scripts/build-package-pdfs.py
+node scripts/build-pages.mjs
+python3 scripts/check-site.py
+```
+
+The generator reads website data through `scripts/package-pdf-data.mjs` and uses the current date in Asia/Kolkata, or an explicit `--date YYYY-MM-DD`. It embeds installed Arial fonts on macOS (with a Helvetica rupee glyph) or DejaVu Sans on Linux. Generated PDFs and their manifest are committed assets, so Vercel does not need Python or system fonts. The website build rejects stale package data or missing PDFs. A combined 10-page review document is written to the ignored `output/pdf/travorun-holiday-packages.pdf`.
+
+Validation: rendered and visually reviewed all 10 pages; checked page counts, package references, per-person prices, two-person totals, rupee text and page boundaries. Existing site checks pass for all 107 pages, including the five PDF download links. This PDF update is local and has not been pushed or deployed.
+
+## Travorun branding and About Us
+
+Renamed the visible website branding, page titles, metadata, accessibility labels, WhatsApp greetings and package PDFs to Travorun. The About Us page includes the supplied introduction, four reasons to choose Travorun, and closing invitation. Existing domain settings and browser storage keys are unchanged.
+
+Validation: regenerated all 106 detail pages; all 107 pages pass the existing link, image and heading checks, with no old name in their visible text. JavaScript syntax checks pass. Changes are local and have not been pushed or deployed.

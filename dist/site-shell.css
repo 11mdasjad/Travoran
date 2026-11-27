@@ -248,3 +248,9 @@ body.travel-site { padding-top: var(--site-header-height); }
   .travel-site .photo-details { padding: 22px 18px; }
   .travel-site .travel-header nav { left: 14px; right: 14px; }
 }
+
+/* About Us values */
+.about-values { padding-left: 1.4rem; }
+.about-values li { padding-left: .3rem; }
+.about-values li::marker { color: #1265c8; }
+.about-values strong { color: #123665; }

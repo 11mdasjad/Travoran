@@ -5,3 +5,7 @@
 node_modules/
 __pycache__/
 *.pyc
+
+# Local PDF render previews and combined review artifact
+tmp/pdfs/
+output/pdf/
