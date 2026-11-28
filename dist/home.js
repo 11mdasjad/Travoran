@@ -62,15 +62,14 @@
     location.assign(`${service === 'holidays' ? '/tours/' : '/plan-your-trip/'}?${query}`);
   });
 
-  const destinationOrder = ['kerala', 'rajasthan', 'kashmir', 'goa', 'agra', 'varanasi'];
+  const destinationOrder = ['shimla', 'manali', 'kashmir', 'goa', 'kerala', 'rajasthan'];
   document.querySelector('#home-destinations').innerHTML = destinationOrder.map(key => {
     const destination = destinations.find(item => item[2] === key);
     return `<a class="destination-tile" href="/destinations/${slug(destination[0])}/"><div><img src="${photo(images[key])}" alt="${escapeHTML(destination[0])}" loading="lazy" width="300" height="360"></div><h3>${destination[0]}</h3><small>${destination[1]}</small></a>`;
   }).join('');
 
-  const filterGroups = { all: [0, 3, 1, 2, 4], heritage: [0, 1], nature: [3, 4], spiritual: [2] };
   function renderTrips(filter) {
-    const indices = filterGroups[filter];
+    const indices = tours.map((tour, index) => ({tour, index})).filter(({tour}) => filter === 'all' || packageDetails[tour[4]].category === filter).sort((a,b) => packageRank(a.tour)-packageRank(b.tour)).map(({index}) => index);
     document.querySelector('#home-packages').innerHTML = indices.map(index => tourCard(tours[index], index)).join('');
     document.querySelector('#home-trip-count').textContent = `${indices.length} journeys to explore`;
     document.querySelectorAll('[data-trip-filter]').forEach(button => {

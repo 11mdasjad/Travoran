@@ -129,7 +129,7 @@ def page_frame(c, doc, item):
     c.setFont('PackageSans',8)
     c.drawString(M+74,H-83,'Discover more. Travel better.')
     c.drawString(M+74,H-96,'India holidays | Private & customizable journeys')
-    c.drawString(M+74,H-109,'Contact: +91 75790 21702')
+    c.drawString(M+74,H-109,'Contact: +91 75799 21702 | +91 92584 45457')
     c.setFont('PackageSans',12)
     c.drawRightString(W-M,H-48,'QUOTATION' if doc.page == 1 else 'ITINERARY')
     c.setFont('PackageSans',8); c.setFillColor(BLUE)
@@ -170,15 +170,15 @@ def package_story(item):
         'Hotel category, room requirements, group size and itinerary changes may change the price. Child and solo-traveler rates are quoted separately.',
         'The final quotation will specify payment and cancellation terms before you confirm. No payment is collected through the website.'
     ]: story += [p(e(note),'small'),Spacer(1,5)]
-    story += [PageBreak(),p(e(item['name']),'heading'),Spacer(1,5),p(e(item['route'])+f" | {item['days']-1} nights / {item['days']} days"),Spacer(1,15),p('DAY-BY-DAY ITINERARY','label')]
+    story += [PageBreak(),p(e(item['name']),'heading'),Spacer(1,5),p(e(item['route'])+f" | {item['days']-1} nights / {item['days']} days"),Spacer(1,15),p(e('Stays: ' + '; '.join(f"{city}: {nights} {'night' if nights == 1 else 'nights'}" for city,nights in item['overnights'])),'small'),Spacer(1,8),p('DAY-BY-DAY ITINERARY','label')]
     rows = [[p('Day','th'),p('Suggested experience','th')]]
     rows += [[p(f'<b>{i+1:02}</b>','small'),p(e(day),'small')] for i,day in enumerate(item['itinerary'])]
-    story += [table(rows,[40,CW-40],padding=7),Spacer(1,17)]
+    story += [table(rows,[40,CW-40],padding=5),Spacer(1,17)]
     incs = [p('PLANNED INCLUSIONS','label')]+[p('• '+e(x),'small') for x in item['inclusions']]
     excs = [p('NOT INCLUDED','label')]+[p('• '+e(x),'small') for x in item['exclusions']]
     coverage = columns(incs,excs,[CW/2+8,CW/2-8])
-    story += [coverage,Spacer(1,17),p('MAKE THIS JOURNEY YOURS','label'),p('Share your preferred dates, traveler count, hotel preference and any special requirements. The route, daily pace and activities can be adjusted before your final quotation.','small'),Spacer(1,17)]
-    bottom = columns([p('CONTACT & BOOKING','label'),p('<b>TRAVORUN</b>'),p('Phone / WhatsApp: +91 75790 21702'),p('<link href="https://wa.me/917579021702" color="#23578b">Start a WhatsApp enquiry</link>','small')],
+    story += [coverage,Spacer(1,17),p('MAKE THIS JOURNEY YOURS','label'),p(e(' '.join(item.get('notes', []))) if item.get('notes') else 'Share your dates, traveler count, hotel preference and special requirements. Final arrangements are confirmed in your quotation.','small'),Spacer(1,17)]
+    bottom = columns([p('CONTACT & BOOKING','label'),p('<b>TRAVORUN</b>'),p('Phone / WhatsApp: +91 75799 21702'),p('Additional contact: +91 92584 45457'),p('<link href="https://wa.me/917579921702" color="#23578b">Start a WhatsApp enquiry</link>','small')],
                      [p('<b>For TRAVORUN</b>','right'),Spacer(1,25),p('Travel planning team','right'),p('Booking subject to written confirmation','right')],[CW*.55,CW*.45])
     story += [KeepTogether(bottom)]
     return story
@@ -197,7 +197,7 @@ for item in data:
     if len(pdf) != 2: raise RuntimeError(f'{target.name}: expected 2 pages; got {len(pdf)}. Adjust layout before delivery.')
     combined.insert_pdf(pdf)
     print(f'Generated {target.relative_to(ROOT)} ({len(pdf)} pages)')
-combined.set_metadata({'title':'TRAVORUN | Holiday Package Quotations','author':'TRAVORUN','subject':'Five illustrative holiday package estimates and itineraries'})
+combined.set_metadata({'title':'TRAVORUN | Holiday Package Quotations','author':'TRAVORUN','subject':f'{len(data)} illustrative holiday package estimates and itineraries'})
 combined.save(ARTIFACTS/'travorun-holiday-packages.pdf',garbage=4,deflate=True)
 manifest = {'preparedOn':args.date,'sourceHash':hashlib.sha256(raw).hexdigest(),'files':[x['slug']+'.pdf' for x in data]}
 (OUT/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')

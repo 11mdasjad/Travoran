@@ -4,7 +4,7 @@ Travel website with a MakeMyTrip-inspired blue-and-white discovery layout and Tr
 
 ## Included
 
-- Responsive homepage and 106 additional pages: destination listings and details, tour listings and day-by-day itineraries, travel stories, services, about, FAQs, privacy, gallery, saved journeys and trip planning.
+- Responsive homepage and 115 additional pages: destination listings and details, tour listings and day-by-day itineraries, travel stories, services, about, FAQs, privacy, gallery, saved journeys and trip planning.
 - Standalone two-step WhatsApp trip enquiries, local saved favorites, filtered destination gallery and tour finder.
 - Locally served travel photography, canonical metadata on detail pages, Open Graph metadata, breadcrumbs, sitemap and robots.txt.
 
@@ -22,7 +22,7 @@ All 107 pages passed local link, image reference, H1 and image alternative text 
 
 ## Remaining integrations
 
-Trip enquiries open WhatsApp for +91 75790 21702 with the completed details; visitors review the message and tap Send. The homepage holiday search opens filtered tour results; hotel, transfer, guide and custom-trip tabs open the trip planner. Contact, footer and floating buttons link to WhatsApp. Email delivery, a database, authentication and a secure admin CMS are not implemented. Business credentials, team profiles and genuine customer reviews must be supplied before publication of those claims. Itineraries are illustrative and do not guarantee availability or package inclusions.
+Trip enquiries open WhatsApp for +91 75799 21702 with the completed details; visitors review the message and tap Send. The homepage holiday search opens filtered tour results; hotel, transfer, guide and custom-trip tabs open the trip planner. Contact, footer and floating buttons link to WhatsApp. Email delivery, a database, authentication and a secure admin CMS are not implemented. Business credentials, team profiles and genuine customer reviews must be supplied before publication of those claims. Itineraries are illustrative and do not guarantee availability or package inclusions.
 
 Images are sourced from Unsplash; the corrected Varanasi image is https://unsplash.com/s/photos/varanasi-ghat (photo-1561359313-0639aad49ca6). Other asset IDs are retained in their filenames. Fonts load from Google Fonts with system fallbacks.
 
@@ -86,3 +86,21 @@ Validation: rendered and visually reviewed all 10 pages; checked page counts, pa
 Renamed the visible website branding, page titles, metadata, accessibility labels, WhatsApp greetings and package PDFs to Travorun. The About Us page includes the supplied introduction, four reasons to choose Travorun, and closing invitation. Existing domain settings and browser storage keys are unchanged.
 
 Validation: regenerated all 106 detail pages; all 107 pages pass the existing link, image and heading checks, with no old name in their visible text. JavaScript syntax checks pass. Changes are local and have not been pushed or deployed.
+
+## Expanded holiday catalogue
+
+Added Shimla & Kufri (3N/4D, ₹15,999), Manali & Solang Valley (4N/5D, ₹18,999), Shimla Manali (6N/7D, ₹27,999), Kashmir Valley (5N/6D, ₹32,999) and Goa Beach & Heritage (4N/5D, ₹17,999). These are illustrative per-adult planning estimates on twin sharing for two adults, not supplier-confirmed rates. All ten packages now show pickup/drop, a planned night split, itinerary, inclusions/exclusions and a PDF. Original package indices remain stable for existing saved journeys.
+
+Homepage categories and journey counts derive from the catalogue. Search and destination pages include Shimla and Manali; new routes appear in the sitemap. Run `node scripts/check-packages.mjs` for catalogue, destination/style/budget filters, sorting and enquiry-link checks.
+
+Destination references: [Shimla](https://himachaltourism.gov.in/destination/shimla/), [Manali](https://himachaltourism.gov.in/destination/manali/), [Kashmir](https://www.incredibleindia.gov.in/en/trips/trip-listing/srinagars-natural-and-cultural-wonders), and [Goa](https://www.incredibleindia.gov.in/en/goa). Itineraries are original suggested plans; official destination information does not confirm our prices, hotel availability or operating access.
+
+New destination photos are sourced from Incredible India: [Tara Devi, Shimla](https://www.incredibleindia.gov.in/en/himachal-pradesh/shimla) (`dist/assets/shimla-tara-devi.jpg`) and [Hadimba Temple, Manali](https://www.incredibleindia.gov.in/en/himachal-pradesh/manali) (`dist/assets/manali-hadimba.jpg`).
+
+Validation of the expanded catalogue: all 116 pages pass link, image and heading checks; package and homepage filter checks pass; all ten two-page PDFs were rendered and reviewed. Desktop package cards were inspected in Chrome and the full itinerary content in Safari. A native browser window/capture failure prevented completing the mobile visual check. This update is local and has not been pushed.
+
+## Contact numbers — November 2026
+
+Updated the primary contact and WhatsApp enquiry destination to +91 75799 21702. Added +91 92584 45457 as an additional call and WhatsApp contact in every page footer and on the Contact page, with both call links on package pages. All ten downloadable package PDFs include both numbers. The floating WhatsApp button and trip planner use the primary number.
+
+Validation: all 116 pages passed link/assets checks and contain both call and WhatsApp links; planner URL checks passed. All ten two-page PDFs passed number checks and were rendered for layout review. The local contact page returned HTTP 200. Browser visual QA was unavailable because the browser access host was unavailable. Changes remain local.

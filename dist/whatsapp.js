@@ -1,5 +1,5 @@
 /* All enquiry links use the company number supplied by the site owner. */
-const TRAVORUN_WHATSAPP_NUMBER = '917579021702';
+const TRAVORUN_WHATSAPP_NUMBER = '917579921702';
 function createWhatsAppLink(details = {}) {
   const fields = [
     ['name', 'Name'], ['email', 'Email'], ['country', 'Country'],
