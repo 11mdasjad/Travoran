@@ -283,11 +283,9 @@ const tours=[
 ];
 const experiences=[['Cultural & Heritage','Monuments, forts and traditions','rajasthan'],['Spiritual & Pilgrimage','Sacred sites and soulful journeys','varanasi'],['Wildlife & Nature','National parks and natural wonders','tiger'],['Adventure & Trekking','Mountains, trails and outdoor thrills','hike'],['Luxury Escapes','Beautiful stays and relaxed experiences','hotel'],['Family Holidays','Time together for all ages','family'],['Honeymoon Getaways','Romantic destinations and memories','couple'],['Culinary Experiences','Local flavors and food trails','food']];
 const stories=[['Best Time to Visit Rajasthan','Travel Guide','1 min read','rajasthan','Planning Rajasthan around your interests','Start with the places you most want to experience: Jaipur’s architecture, Jodhpur’s old town, Udaipur’s lakes, or the desert. Build in time between cities so travel days feel unhurried. Before confirming dates, check local weather, festivals, opening days, and conditions with your travel coordinator.'],['Top 10 Things to Do in Kerala','Destination Guide','1 min read','kerala','A slower journey through Kerala','Explore Fort Kochi, discover regional food, walk through tea country, photograph hill landscapes, spend time beside the backwaters, visit local markets, browse craft studios, enjoy a coastal afternoon, learn about regional traditions, and leave a day open for discoveries. Choose a few experiences rather than rushing through them all.'],['A Complete Guide to Varanasi','Travel Guide','1 min read','varanasi','Exploring Varanasi thoughtfully','Allow time for the ghats, old city lanes, local craft traditions, and a visit to Sarnath. Ask permission before photographing people or ceremonies, dress respectfully at religious sites, and arrange local guidance for a richer understanding of the city. Confirm any boat outing based on current river conditions.'],['Himalayan Trekking Guide','Adventure','1 min read','hike','Choose the journey that suits you','Select walks according to your experience and fitness, and discuss the route, altitude, weather, equipment, and emergency arrangements with a qualified local operator. Leave flexible days in your itinerary. Mountain conditions can change, so confirm current access before setting out.'],['Travel Tips for First Time Travelers','Travel Tips','1 min read','couple','Make space for the unexpected','Keep your first journey focused on a few destinations. Allow rest after arrival, save copies of essential documents, and confirm transport and accommodation details before departure. Share dietary needs and accessibility requirements early so your itinerary can be planned around them.']];
-// Illustrative planning estimates in INR, not supplier-confirmed selling rates.
-// Keep pricing here so homepage cards and generated itinerary pages stay in sync.
+// Shared descriptions and itinerary details for holiday packages.
 const packageDetails = {
   "agra": {
-    "price": 24999,
     "theme": "Culture & heritage",
     "highlight": "Three iconic cities, one unforgettable journey",
     "highlights": [
@@ -319,7 +317,6 @@ const packageDetails = {
     "notes": []
   },
   "rajasthan": {
-    "price": 34999,
     "theme": "Royal escapes",
     "highlight": "Palaces, blue lanes and lakeside evenings",
     "highlights": [
@@ -352,7 +349,6 @@ const packageDetails = {
     "notes": []
   },
   "varanasi": {
-    "price": 12999,
     "theme": "Spiritual escapes",
     "highlight": "Slow mornings and timeless riverside rituals",
     "highlights": [
@@ -376,7 +372,6 @@ const packageDetails = {
     "notes": []
   },
   "kerala": {
-    "price": 27999,
     "theme": "Nature & relaxation",
     "highlight": "Tea country meets the peaceful backwaters",
     "highlights": [
@@ -408,7 +403,6 @@ const packageDetails = {
     "notes": []
   },
   "mountain": {
-    "price": 29999,
     "theme": "Mountain escapes",
     "highlight": "Fresh mountain air and days at your own pace",
     "highlights": [
@@ -440,7 +434,6 @@ const packageDetails = {
     "notes": []
   },
   "shimla": {
-    "price": 15999,
     "theme": "Hill station getaway",
     "highlight": "Heritage walks, cedar hills and a Kufri day out",
     "highlights": [
@@ -468,7 +461,6 @@ const packageDetails = {
     ]
   },
   "manali": {
-    "price": 18999,
     "theme": "Mountain escapes",
     "highlight": "Cedar forests, Solang views and valley discoveries",
     "highlights": [
@@ -498,7 +490,6 @@ const packageDetails = {
     ]
   },
   "himachal": {
-    "price": 27999,
     "theme": "Himachal favourites",
     "highlight": "Shimla’s charm and Manali’s valleys in one holiday",
     "highlights": [
@@ -532,7 +523,6 @@ const packageDetails = {
     ]
   },
   "kashmir": {
-    "price": 32999,
     "theme": "Lakes & valleys",
     "highlight": "Dal Lake evenings and beautiful mountain valleys",
     "highlights": [
@@ -566,7 +556,6 @@ const packageDetails = {
     ]
   },
   "goa": {
-    "price": 17999,
     "theme": "Beach & heritage",
     "highlight": "Coastal mornings, colourful lanes and easy evenings",
     "highlights": [
@@ -599,8 +588,6 @@ const packageDetails = {
 };
 const featuredPackageKeys = ['shimla', 'manali', 'kashmir', 'himachal', 'goa', 'kerala', 'agra', 'rajasthan', 'varanasi', 'mountain'];
 const packageRank = t => { const rank=featuredPackageKeys.indexOf(t[4]); return rank<0?featuredPackageKeys.length:rank; };
-const formatINR = amount => '₹' + Number(amount).toLocaleString('en-IN');
-const packagePriceNote = 'Illustrative estimate per adult on twin sharing for 2 adults. Flights, taxes and optional activities extra. Final quote depends on dates, stays and availability.';
 const packageInclusions = t => [packageDetails[t[4]].stay + ' on twin sharing', 'Daily breakfast at the hotel', 'Private vehicle for the planned route', 'Sightseeing transfers as per itinerary'];
 const packageExclusions = ['Flights, trains and travel to the starting city', 'Taxes, monument tickets and local guide fees', 'Lunch, dinner and personal expenses', 'Optional activities, boat rides and travel insurance'];
 const packageExclusionsFor = t => [...packageExclusions, ...(packageDetails[t[4]].extras || [])];
@@ -613,7 +600,7 @@ function imageCard(name,sub,key,href){return `<a class="image-card" href="${href
 function tourCard(t,i){
   const detail = packageDetails[t[4]];
   const href = `/tours/${slug(t[0])}/`;
-  return `<article class="package"><a class="package-photo" href="${href}"><img src="${photo(images[t[4]])}" alt="${t[0]}" loading="lazy" width="600" height="400"><span class="package-theme">${detail.theme}</span><span class="package-duration">${t[1]-1} nights / ${t[1]} days</span></a><button class="favorite" data-favorite="${i}" aria-label="Save ${t[0]}" aria-pressed="${favorites.includes(i)}">${favorites.includes(i)?'♥':'♡'}</button><div class="package-body"><div class="meta">PRIVATE &amp; CUSTOMIZABLE</div><h3><a href="${href}">${t[0]}</a></h3><div class="tour-route">${t[2]}</div><p class="package-description">${detail.highlight}.</p><ul class="package-highlights">${detail.highlights.map(item=>`<li>${item}</li>`).join('')}</ul><div class="package-inclusions" aria-label="Services assumed in this estimate"><span>Hotel stay</span><span>Breakfast</span><span>Transfers</span><span>Sightseeing</span></div><div class="package-price"><span>Indicative starting price</span><div><strong>${formatINR(detail.price)}</strong><span> / person</span></div><small>Twin sharing · flights &amp; taxes extra</small></div><div class="package-actions"><a href="${href}" aria-label="View details for ${t[0]}">View details</a><a class="gold" href="${packageEnquiryURL(t)}" aria-label="Get a quote for ${t[0]}">Get a quote</a></div></div></article>`;
+  return `<article class="package"><a class="package-photo" href="${href}"><img src="${photo(images[t[4]])}" alt="${t[0]}" loading="lazy" width="600" height="400"><span class="package-theme">${detail.theme}</span><span class="package-duration">${t[1]-1} nights / ${t[1]} days</span></a><button class="favorite" data-favorite="${i}" aria-label="Save ${t[0]}" aria-pressed="${favorites.includes(i)}">${favorites.includes(i)?'♥':'♡'}</button><div class="package-body"><div class="meta">PRIVATE &amp; CUSTOMIZABLE</div><h3><a href="${href}">${t[0]}</a></h3><div class="tour-route">${t[2]}</div><p class="package-description">${detail.highlight}.</p><ul class="package-highlights">${detail.highlights.map(item=>`<li>${item}</li>`).join('')}</ul><div class="package-inclusions" aria-label="Planned services"><span>Hotel stay</span><span>Breakfast</span><span>Transfers</span><span>Sightseeing</span></div><div class="package-actions"><a href="${href}" aria-label="View details for ${t[0]}">View details</a><a class="gold" href="${packageEnquiryURL(t)}" aria-label="Enquire now for ${t[0]}">Enquire now</a></div></div></article>`;
 }
 if($('#destinations-grid'))$('#destinations-grid').innerHTML=destinations.slice(0,4).map(d=>imageCard(...d.slice(0,3),'/destinations/'+slug(d[0])+'/')).join('');
 if($('#destination'))$('#destination').innerHTML+=destinations.map(d=>`<option>${d[0]}</option>`).join('');
@@ -640,16 +627,13 @@ if ($('#tour-list')) {
   filter.value = params.get('destination') || '';
   const requestedStyle = params.get('style');
   const style = Object.values(packageDetails).some(detail => detail.styles.includes(requestedStyle)) ? requestedStyle : null;
-  const budget = $('#tour-budget');
   const sort = $('#tour-sort');
   function update() {
     const term = filter.value.toLowerCase();
     const matches = tours.map((t, i) => ({t, i})).filter(({t}) =>
-      (!term || t.join(' ').toLowerCase().includes(term)) && (!style || packageDetails[t[4]].styles.includes(style)) && (!budget.value || packageDetails[t[4]].price <= Number(budget.value))
+      (!term || t.join(' ').toLowerCase().includes(term)) && (!style || packageDetails[t[4]].styles.includes(style))
     );
     if (!sort.value || sort.value === 'recommended') matches.sort((a,b) => packageRank(a.t)-packageRank(b.t));
-    if (sort.value === 'price-low') matches.sort((a,b) => packageDetails[a.t[4]].price - packageDetails[b.t[4]].price);
-    if (sort.value === 'price-high') matches.sort((a,b) => packageDetails[b.t[4]].price - packageDetails[a.t[4]].price);
     if (sort.value === 'duration') matches.sort((a,b) => a.t[1] - b.t[1]);
     $('#tour-list').innerHTML = matches.map(({t, i}) => tourCard(t, i)).join('') ||
       '<div class="empty-state"><h2>A journey made just for you.</h2><p>There is no suggested package for this selection yet. Create a custom trip request instead.</p><a class="gold" href="/plan-your-trip/?destination=' + encodeURIComponent(filter.value) + '">Customize My Trip</a></div>';
@@ -662,7 +646,7 @@ if ($('#tour-list')) {
       }
     } catch {}
   }
-  [filter, budget, sort].forEach(control => control.addEventListener('change', update));
+  [filter, sort].forEach(control => control.addEventListener('change', update));
   update();
 }
 if($('#site-search')){const items=[...destinations.map(d=>[d[0],d[3],'/destinations/'+slug(d[0])+'/']),...tours.map(t=>[t[0],t[3],'/tours/'+slug(t[0])+'/']),...experiences.map(x=>[x[0],x[1],'/experiences/'+slug(x[0])+'/']),...stories.map(x=>[x[0],x[4],'/guides/'+slug(x[0])+'/'])];const input=$('#site-search');function search(){const q=input.value.trim().toLowerCase();const matches=q?items.filter(x=>x.join(' ').toLowerCase().includes(q)):[];$('#search-results').innerHTML=q?(matches.length?matches.map(x=>`<a class="search-result" href="${x[2]}"><h2>${x[0]} <span>→</span></h2><p>${x[1]}</p></a>`).join(''):'<p class="empty-state">No matching journeys. Try a destination, tour name, or experience.</p>'):'<p class="search-hint">Try “Kerala”, “heritage”, or “Golden Triangle”.</p>';$('#search-count').textContent=q?matches.length+' results':'';}input.value=params.get('q')||'';input.addEventListener('input',search);search();}
@@ -687,12 +671,11 @@ if (planner) {
   if (preferences.style && preferences.style !== 'Any') requests.push('Preferred travel style: ' + preferences.style);
   const selectedPackage = tours.find(t => t[0] === params.get('package'));
   if (selectedPackage) {
-    const detail = packageDetails[selectedPackage[4]];
     planner.elements.duration.value = selectedPackage[1] <= 6 ? '4–6 days' : '7–10 days';
-    requests.unshift(`Package: ${selectedPackage[0]} (${selectedPackage[1]-1} nights / ${selectedPackage[1]} days). Website estimate: ${formatINR(detail.price)} per adult, twin sharing; flights and taxes extra. Please confirm the final quote and inclusions.`);
+    requests.unshift(`Package: ${selectedPackage[0]} (${selectedPackage[1]-1} nights / ${selectedPackage[1]} days). Please help personalize this itinerary and confirm the planned inclusions.`);
     const summary = document.createElement('div');
     summary.className = 'selected-package-summary';
-    summary.textContent = `${selectedPackage[0]} · ${selectedPackage[1]-1} nights / ${selectedPackage[1]} days · Indicative ${formatINR(detail.price)} / person`;
+    summary.textContent = `${selectedPackage[0]} · ${selectedPackage[1]-1} nights / ${selectedPackage[1]} days`;
     planner.before(summary);
   }
   planner.elements.requests.value = requests.join('\n');

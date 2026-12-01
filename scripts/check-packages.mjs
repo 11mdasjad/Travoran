@@ -12,7 +12,8 @@ for(const t of tours){
  const details=packageDetails[t[4]];
  assert.equal(t[5].length,t[1],`${t[0]}: itinerary days`);
  assert.equal(details.overnights.reduce((n,stay)=>n+stay[1],0),t[1]-1,`${t[0]}: hotel nights`);
- assert.ok(details.price>0 && details.start && details.end);
+ assert.ok(details.start && details.end);
+ assert.ok(!('price' in details));
  const url=new URL(packageEnquiryURL(t),'https://example.test');
  assert.equal(url.searchParams.get('package'),t[0]);
  assert.equal(url.searchParams.get('destination'),t[2]);
@@ -20,7 +21,7 @@ for(const t of tours){
 }
 function element(value='') {return {value,innerHTML:'',textContent:'',listeners:{},addEventListener(type,fn){this.listeners[type]=fn;},change(value){this.value=value;this.listeners.change?.();}};}
 function listing(query=''){
- const nodes=Object.fromEntries(['tour-list','tour-destination','tour-budget','tour-sort','result-count'].map(id=>['#'+id,element()]));
+ const nodes=Object.fromEntries(['tour-list','tour-destination','tour-sort','result-count'].map(id=>['#'+id,element()]));
  nodes['#tour-sort'].value='recommended';
  const context={URLSearchParams,location:{pathname:'/tours/',search:query},localStorage:{getItem:()=>null},sessionStorage:{getItem:()=>null,setItem(){}},document:{querySelector:s=>nodes[s]||null,querySelectorAll:()=>[],addEventListener(){}},window:{matchMedia:()=>({addEventListener(){}})}};
  vm.createContext(context);vm.runInContext(app,context);
@@ -32,11 +33,8 @@ for(const destination of destinations){nodes=listing('?destination='+encodeURICo
 nodes=listing('?destination=Kashmir');assert.deepEqual(names(nodes),['Kashmir Valley Holiday']);
 nodes=listing('?destination=Goa');assert.deepEqual(names(nodes),['Goa Beach & Heritage Holiday']);
 nodes=listing('?destination=Manali&style=Family%20Holidays');assert.equal(names(nodes).length,3);
-nodes['#tour-budget'].change('20000');assert.deepEqual(names(nodes),['Manali & Solang Valley Escape']);
-nodes['#tour-budget'].change('15000');assert.equal(names(nodes).length,0);assert.match(nodes['#tour-list'].innerHTML,/Customize My Trip/);
-nodes=listing();nodes['#tour-sort'].change('price-low');
-let prices=names(nodes).map(name=>packageDetails[tours.find(t=>t[0]===name)[4]].price);assert.deepEqual(prices,[...prices].sort((a,b)=>a-b));
-nodes['#tour-sort'].change('price-high');prices=names(nodes).map(name=>packageDetails[tours.find(t=>t[0]===name)[4]].price);assert.deepEqual(prices,[...prices].sort((a,b)=>b-a));
+nodes=listing('?destination=NoSuchDestination');assert.equal(names(nodes).length,0);assert.match(nodes['#tour-list'].innerHTML,/Customize My Trip/);
+nodes=listing();assert.doesNotMatch(nodes['#tour-list'].innerHTML,/₹|Indicative starting price|package-price/);
 nodes['#tour-sort'].change('duration');const days=names(nodes).map(name=>tours.find(t=>t[0]===name)[1]);assert.deepEqual(days,[...days].sort((a,b)=>a-b));
 console.log(`PASS: ${tours.length} packages, ${destinations.length} destinations, hotel nights, itinerary days, stable favorites, enquiry links, combined filters and sorting.`);
 // Execute the real homepage rendering and filter listeners with a minimal DOM.
